@@ -1,0 +1,11 @@
+{
+  "name": "@trades-bookkeeping/core",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Provider-independent transaction normalization for bookkeeping",
+  "exports": { ".": "./src/index.js", "./plaid": "./src/plaid.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
